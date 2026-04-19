@@ -1,0 +1,6 @@
+{
+	"name": "ai-admin-content-co",
+	"dependencies": {
+		"ai-admin-content-shared": "file:../common/ai-admin-content-shared"
+	}
+}

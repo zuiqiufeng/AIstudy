@@ -1,0 +1,6 @@
+{
+	"name": "ai-admin-taxonomy-co",
+	"dependencies": {
+		"ai-admin-taxonomy-shared": "file:../common/ai-admin-taxonomy-shared"
+	}
+}

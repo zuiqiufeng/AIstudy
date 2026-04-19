@@ -1,0 +1,14 @@
+{
+	"bsonType": "object",
+	"required": ["file_url", "created_at", "updated_at"],
+	"properties": {
+		"name": { "bsonType": "string" },
+		"file_id": { "bsonType": "string" },
+		"file_url": { "bsonType": "string" },
+		"file_type": { "bsonType": "string" },
+		"size": { "bsonType": "int" },
+		"usage": { "bsonType": "string" },
+		"created_at": {},
+		"updated_at": {}
+	}
+}

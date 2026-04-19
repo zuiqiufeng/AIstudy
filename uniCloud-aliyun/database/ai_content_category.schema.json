@@ -1,0 +1,13 @@
+{
+	"bsonType": "object",
+	"required": ["name", "status", "created_at", "updated_at"],
+	"properties": {
+		"name": { "bsonType": "string" },
+		"slug": { "bsonType": "string" },
+		"sort": { "bsonType": "int" },
+		"status": { "enum": ["enabled", "disabled"] },
+		"description": { "bsonType": "string" },
+		"created_at": {},
+		"updated_at": {}
+	}
+}
